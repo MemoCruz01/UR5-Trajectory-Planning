@@ -1,0 +1,167 @@
+╔═══════════════════════════════════════════════════════════════════════════╗
+║                    GITHUB SETUP QUICK GUIDE                                ║
+║              UR5 Trajectory Planning System - Publishing Guide             ║
+╚═══════════════════════════════════════════════════════════════════════════╝
+
+FILES CREATED:
+═════════════════════════════════════════════════════════════════════════════
+
+1. .gitignore
+   - Location: Root folder
+   - Purpose: Tells Git which files NOT to upload
+   - What it excludes:
+     • *.mat (MATLAB data files - large)
+     • *.mp4 (videos - very large)
+     • *.txt (log files)
+     • *.asv (MATLAB autosave)
+     • .DS_Store, Thumbs.db (OS files)
+     • .vscode, .idea (IDE files)
+
+2. LICENSE
+   - Location: Root folder
+   - Type: MIT License
+   - Means: Anyone can use, modify, and distribute your code freely
+   - Only requirement: Include the license with your code
+
+
+STEP-BY-STEP: PUSH TO GITHUB
+═════════════════════════════════════════════════════════════════════════════
+
+STEP 1: Initialize Git in your folder
+────────────────────────────────────────────────────────────────────────────
+Open PowerShell in your folder and run:
+
+  git init
+
+This creates a hidden .git folder (don't touch it!)
+
+
+STEP 2: Create a GitHub Repository
+────────────────────────────────────────────────────────────────────────────
+Go to: https://github.com/new
+
+Fill in:
+  • Repository name: UR5-Trajectory-Planning
+  • Description: Complete kinematic and trajectory planning system for UR5
+  • Visibility: Public or Private (your choice)
+  • DO NOT check "Initialize with README"
+  • Click "Create repository"
+
+Copy the repository URL (looks like):
+  https://github.com/YOUR_USERNAME/UR5-Trajectory-Planning.git
+
+
+STEP 3: Add Files to Git
+────────────────────────────────────────────────────────────────────────────
+cd "d:\A EMINENT Master\8 U Orleans Stuff\4 Lectures\Robotic Arms"
+
+git add .
+
+This stages all files (the .gitignore will automatically exclude large files)
+
+
+STEP 4: Create Your First Commit
+────────────────────────────────────────────────────────────────────────────
+git commit -m "Initial commit: UR5 trajectory planning system with visualization and analysis"
+
+Example good messages:
+  ✓ "Initial commit: Add core kinematic functions"
+  ✓ "Add smooth animation video generation"
+  ✓ "Implement trajectory analysis with multi-aspect evaluation"
+
+Bad messages to avoid:
+  ✗ "blah"
+  ✗ "fix"
+  ✗ "update"
+
+
+STEP 5: Set Main Branch
+────────────────────────────────────────────────────────────────────────────
+git branch -M main
+
+This renames your default branch to "main" (GitHub standard)
+
+
+STEP 6: Connect to Remote Repository
+────────────────────────────────────────────────────────────────────────────
+Replace the URL with YOUR repository URL:
+
+  git remote add origin https://github.com/YOUR_USERNAME/UR5-Trajectory-Planning.git
+
+
+STEP 7: Push to GitHub
+────────────────────────────────────────────────────────────────────────────
+git push -u origin main
+
+You'll be asked to authenticate:
+  • Log in with your GitHub credentials
+  • (First time might need GitHub token or SSH setup)
+
+
+COMPLETE COMMAND SEQUENCE:
+═════════════════════════════════════════════════════════════════════════════
+
+cd "d:\A EMINENT Master\8 U Orleans Stuff\4 Lectures\Robotic Arms"
+git init
+git add .
+git commit -m "Initial commit: UR5 trajectory planning system"
+git branch -M main
+git remote add origin https://github.com/YOUR_USERNAME/UR5-Trajectory-Planning.git
+git push -u origin main
+
+
+WHAT GETS UPLOADED VS EXCLUDED:
+═════════════════════════════════════════════════════════════════════════════
+
+UPLOADED (Source Code - ~500 KB):
+  ✓ All .m files (MATLAB source)
+  ✓ README.md
+  ✓ LICENSE
+  ✓ .gitignore
+  ✓ .md documentation files
+
+NOT UPLOADED (Large/Generated - saved locally):
+  ✗ *.mat files (100+ MB possible)
+  ✗ *.mp4 videos (50+ MB)
+  ✗ *.txt output logs
+  ✗ OS files (.DS_Store, Thumbs.db)
+
+
+FUTURE UPDATES:
+═════════════════════════════════════════════════════════════════════════════
+
+Once pushed, to update:
+
+  git add .
+  git commit -m "Description of changes"
+  git push
+
+
+VERIFY IT WORKED:
+═════════════════════════════════════════════════════════════════════════════
+
+1. Go to: https://github.com/YOUR_USERNAME/UR5-Trajectory-Planning
+2. You should see all your .m files and documentation
+3. Scroll down to see README.md displayed beautifully
+4. Click "LICENSE" to verify it's there
+
+
+TROUBLESHOOTING:
+═════════════════════════════════════════════════════════════════════════════
+
+Error: "fatal: Not a git repository"
+  Solution: Run "git init" first
+
+Error: "remote origin already exists"
+  Solution: Run "git remote remove origin" then try again
+
+Error: "Permission denied"
+  Solution: You need to authenticate - GitHub will prompt you
+
+
+QUESTIONS?
+═════════════════════════════════════════════════════════════════════════════
+
+GitHub Docs: https://docs.github.com/en
+Git Basics: https://git-scm.com/book/en/v2
+MIT License: https://opensource.org/licenses/MIT

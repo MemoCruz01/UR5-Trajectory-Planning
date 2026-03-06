@@ -1,0 +1,70 @@
+# ═══════════════════════════════════════════════════════════════════════════
+# .gitignore for UR5 Trajectory Planning System
+# Specifies files that should NOT be uploaded to GitHub
+# ═══════════════════════════════════════════════════════════════════════════
+
+# ─────────────────────────────────────────────────────────────────────────
+# MATLAB Generated Files (Large, system-dependent)
+# ─────────────────────────────────────────────────────────────────────────
+
+# Data files (can be large)
+*.mat
+*.asv                          # MATLAB autosave files
+
+# Generated output files
+*.txt                           # Log files, output files
+*.mp4                           # Video files (very large)
+*.avi
+*.mov
+
+# MATLAB cache
+*.mex*
+*.o
+slprj/
+sldebug_configSet.mat
+
+# Simulink files
+*.slxc
+*.slx.autosave
+
+# ─────────────────────────────────────────────────────────────────────────
+# Operating System Files
+# ─────────────────────────────────────────────────────────────────────────
+
+.DS_Store                       # macOS
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db                       # Windows
+
+# ─────────────────────────────────────────────────────────────────────────
+# IDE & Editor Files
+# ─────────────────────────────────────────────────────────────────────────
+
+.vscode/                        # VS Code
+.idea/                          # IntelliJ / PyCharm
+*.swp                           # Vim
+*.swo
+*~
+.project                        # Eclipse
+
+# ─────────────────────────────────────────────────────────────────────────
+# Python (if using Python scripts)
+# ─────────────────────────────────────────────────────────────────────────
+
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# ─────────────────────────────────────────────────────────────────────────
+# Temporary Files
+# ─────────────────────────────────────────────────────────────────────────
+
+*.tmp
+*.temp
+*.bak
+*.backup
+*.orig
